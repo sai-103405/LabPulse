@@ -4,6 +4,12 @@
 
 Students sign up, browse lab computers, reserve free slots, and report problems. Admins manage the inventory and track booking trends and open issues. The first admin is created by the lab team (never via public registration) — see [First admin](#first-admin).
 
+## Live Demo
+
+- **Live Application:** https://lab-pulse-taupe.vercel.app
+- **Backend API:** https://labpulse-backend-51td.onrender.com
+- **GitHub Repository:** https://github.com/sai-103405/LabPulse
+
 ## Features
 
 - **Authentication** — email + password (bcrypt-hashed, 12+ chars), JWT in an **HttpOnly cookie** (JavaScript never sees the token), 1-hour sessions revalidated against the DB on every request, rate-limited auth endpoints (10 req / 15 min / IP).
