@@ -143,3 +143,35 @@ One GitHub repo, two services — see **[DEPLOYMENT.md](./DEPLOYMENT.md)** for t
 - **Backend → Render**: root directory `backend/`, build `npm install`, start `npm start`, health check `/api/health`.
 - **Frontend → Vercel**: root directory `frontend/`; set `VITE_API_URL` to the Render URL, then redeploy.
 - Both must be HTTPS for the cross-site HttpOnly cookie to work.
+  
+
+## Screenshots and Demo
+
+The following screenshots demonstrate the main LabPulse workflows:
+
+- Login and Registration
+- Admin Dashboard and Analytics
+- Student Dashboard
+- Computer Inventory
+- Booking Calendar and Hourly Slot Selection
+- My Bookings and Issue Reporting
+
+Screenshots will be maintained in the `docs/screenshots/` directory.
+
+## AI Development Experience – Code0
+
+Code0 (CodeZero) was used as an AI development assistant throughout LabPulse development for planning, implementation, debugging, and testing.
+
+### Key Tasks Completed Using Code0
+
+1. **Authentication and Admin Setup:** Implemented student registration, secure login, JWT authentication, role-based access, and a one-time admin creation script.
+
+2. **Booking System:** Developed student booking functionality with hourly slots, availability validation, cancellation, and double-booking prevention.
+
+3. **Frontend UI Redesign:** Improved the React application with responsive dashboards, laboratory imagery, inventory cards, and an interactive booking interface.
+
+4. **Admin Analytics and Issue Management:** Implemented dashboard statistics, booking trends, and issue reporting and status management.
+
+5. **Testing and Deployment:** Used Code0 to prepare backend integration tests, resolve issues, verify frontend lint/build, and prepare the application for Render and Vercel deployment.
+
+AI-assisted changes were reviewed and verified through testing during development.
