@@ -132,6 +132,16 @@ All routes under `/api`. Errors return `{ "message": "…" }` with proper status
 
 Passwords must be at least 12 characters.
 
+## Screenshots
+
+Captured from the running app (dashboard, booking flow and admin views):
+
+|  |  |
+|---|---|
+| ![Dashboard overview](docs/screenshots/Screenshot%202026-12-14%20at%207.32.28%E2%80%AFPM.png) | ![Dashboard](docs/screenshots/Screenshot%202026-12-14%20at%207.33.23%E2%80%AFPM.png) |
+| ![Dashboard view](docs/screenshots/Screenshot%202026-12-14%20at%207.33.39%E2%80%AFPM.png) | ![Bookings](docs/screenshots/Screenshot%202026-12-14%20at%207.34.12%E2%80%AFPM.png) |
+| ![Admin view](docs/screenshots/Screenshot%202026-12-14%20at%207.34.22%E2%80%AFPM.png) | ![Admin analytics](docs/screenshots/Screenshot%202026-12-14%20at%207.34.34%E2%80%AFPM.png) |
+
 ## Testing
 
 ```bash
